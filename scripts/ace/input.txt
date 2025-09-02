@@ -1,0 +1,1 @@
+python scripts/ace/ace_call.py --prompt "funk disco, energetic and danceable, 4/4 at 118 BPM, in A minor" --duration 40 --seed 114514

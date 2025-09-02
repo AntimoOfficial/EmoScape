@@ -1,0 +1,7 @@
+scene_id,start_time,end_time,start_frame,end_frame,key_frame,video_path,audio_path,keyframe_path
+scene_000,0.0,8.166666666666666,0,245,122,,,data/bilibili/5jj1Hyab0Sw/keyframes\scene_000.jpg
+scene_001,8.166666666666666,18.566666666666666,245,557,401,,,data/bilibili/5jj1Hyab0Sw/keyframes\scene_001.jpg
+scene_002,18.566666666666666,27.433333333333334,557,823,690,,,data/bilibili/5jj1Hyab0Sw/keyframes\scene_002.jpg
+scene_003,27.433333333333334,36.333333333333336,823,1090,956,,,data/bilibili/5jj1Hyab0Sw/keyframes\scene_003.jpg
+scene_004,36.333333333333336,47.266666666666666,1090,1418,1254,,,data/bilibili/5jj1Hyab0Sw/keyframes\scene_004.jpg
+scene_005,47.266666666666666,58.8,1418,1764,1591,,,data/bilibili/5jj1Hyab0Sw/keyframes\scene_005.jpg
